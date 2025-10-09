@@ -1,12 +1,13 @@
 {
   "name": "goit-js-hw-405",
-  "private": true,
+  "homepage": "https://andrii-avramenko.github.io/goit-js-hw-405/",
   "version": "0.0.0",
   "type": "module",
   "scripts": {
     "dev": "vite",
     "build": "vite build",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "deploy": "gh-pages -d dist"
   },
   "devDependencies": {
     "vite": "^7.1.7"
